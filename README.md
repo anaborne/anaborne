@@ -2,7 +2,7 @@
 
 I find where a product or a process breaks for the people using it, and I measure it before anyone builds a fix. At Wharton that was doctoral students hand-matching 60,000+ corporate filings, and the pipeline I built cut the manual work 50%. On my own time I study prediction markets with public data; every study below lost to the market or came back null.
 
-Education: University of Pennsylvania, B.A. Computer Science and English, December 2026 conferral, available now.
+Education: University of Pennsylvania, B.A. Computer Science and English (Creative Writing), August 2022 to December 2026. Available now.
 
 Location: New York, NY
 
@@ -28,6 +28,11 @@ Contact: immanuel.anaborne@gmail.com | [anaborne.github.io](https://anaborne.git
 
 ## Experience
 
-- Mercor and DataAnnotation, Software Engineer (Independent Contractor), June 2026 to present: reviewed more than 2,000 model-generated Python and JavaScript solutions for logic errors, time complexity and edge cases, and wrote more than 500 multi-turn prompts built to break models on dynamic programming, concurrency and data structures.
-- Wharton Accounting Department, Data Engineering Research Assistant, June 2025 to June 2026: built a RAG pipeline over the OpenAI API that cut manual disclosure-classification effort by 50 percent, and an async ingestion service that parsed more than 60,000 corporate filings.
-- GoodRun, Software Engineer Intern, May 2024 to August 2024: shipped an in-house React feedback tool that replaced a paid vendor, and cut production deployment failures 15% by hardening CI/CD in GitHub Actions.
+- Mercor and Surge AI, Independent Contractor, AI Model Evaluation, June 2026 to present: designed and ran adversarial evaluation suites testing how frontier LLMs use external APIs, structured data schemas and multi-step developer workflows, and audited AI-written code reviews claim by claim against diffs, test logs and sandbox runs.
+- Wharton Accounting Department, Data Engineering Research Assistant, June 2025 to June 2026: integrated more than 60,000 corporate filings through automated ingestion with Pydantic schema validation, deployed a RAG classification pipeline over the OpenAI API that cut manual content mapping by 50 percent, and built entity resolution across more than 500 organizations.
+- GoodRun, Product & Software Engineering Intern, May 2024 to August 2024: evaluated third-party feedback vendors, built an in-house React replacement that ended the license fee, and cut production deployment failures 15 percent.
+
+## Leadership
+
+- Korean Student Association, University of Pennsylvania, Executive Board, Corporate Sponsorships, January 2023 to May 2026: ran the sponsor pipeline from first outreach through negotiation and close, and ran 20+ events a year on a $5,000 operating budget, most of it offset by national-brand sponsorships.
+- Korean Undergraduate Business Society (Wharton), Senior Consultant, April 2023 to May 2025: built unit-economics and operating-cost models for 5 consumer and retail clients on a 6-person team.
